@@ -1,0 +1,30 @@
+{
+  "include": [
+    {
+      "text": "include $pages[$name]",
+      "range": {
+        "byteOffset": {
+          "start": 781,
+          "end": 802
+        },
+        "start": {
+          "line": 26,
+          "column": 0
+        },
+        "end": {
+          "line": 26,
+          "column": 21
+        }
+      },
+      "file": "vulnerabilities/fi/index.php",
+      "lines": "include $pages[$name];\r",
+      "charCount": {
+        "leading": 0,
+        "trailing": 2
+      },
+      "language": "Php"
+    }
+  ],
+  "persist": [],
+  "name": []
+}

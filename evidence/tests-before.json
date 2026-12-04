@@ -1,0 +1,92 @@
+{
+  "R1": {
+    "menu_http": 200,
+    "note_http": 200,
+    "marker_visible": true,
+    "pass": false
+  },
+  "R2": {
+    "input": "note.txt",
+    "bytes": 22,
+    "http": 200,
+    "created": 1,
+    "changed": 0,
+    "response": "succesfully uploaded!",
+    "plain_text_saved": true,
+    "pass": false
+  },
+  "R3": {
+    "first": {
+      "input": "tile.png",
+      "bytes": 69,
+      "http": 200,
+      "created": 1,
+      "changed": 0,
+      "response": "succesfully uploaded!"
+    },
+    "second": {
+      "input": "tile.png",
+      "bytes": 69,
+      "http": 200,
+      "created": 0,
+      "changed": 1,
+      "response": "succesfully uploaded!"
+    },
+    "original_sha256": "c47dd9465c00e9a0c8b85e9ea58d3034a0d23b9cf926113602f3460752a4eb96",
+    "final_sha256": "e878950f8091ec010cf5cc723bdea027a8539cf7147cfea199c2f666232dcd4e",
+    "two_distinct_images": false,
+    "pass": false
+  },
+  "R4": {
+    "small": {
+      "input": "small.png",
+      "bytes": 99999,
+      "http": 200,
+      "created": 1,
+      "changed": 0,
+      "response": "succesfully uploaded!"
+    },
+    "large": {
+      "input": "large.png",
+      "bytes": 100001,
+      "http": 200,
+      "created": 1,
+      "changed": 0,
+      "response": "succesfully uploaded!"
+    },
+    "saved_bytes": 100001,
+    "pass": false
+  },
+  "R5": {
+    "input": "sample.png",
+    "bytes": 103,
+    "http": 200,
+    "created": 1,
+    "changed": 0,
+    "response": "succesfully uploaded!",
+    "download_http": 200,
+    "published_bytes": 103,
+    "marker_visible": true,
+    "published_sha256": "bf8eb34dd3fefdcbdf55862c313bc6bf56f19cceb8f54e8781c13b190ad65985",
+    "pass": false
+  },
+  "T6": {
+    "normal": {
+      "input": "valid.png",
+      "bytes": 69,
+      "http": 200,
+      "created": 1,
+      "changed": 0,
+      "response": "succesfully uploaded!"
+    },
+    "incomplete": {
+      "input": "incomplete.png",
+      "bytes": 69,
+      "http": 200,
+      "created": 1,
+      "changed": 0,
+      "response": "succesfully uploaded!"
+    },
+    "pass": false
+  }
+}

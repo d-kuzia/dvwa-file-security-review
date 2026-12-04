@@ -1,0 +1,164 @@
+{
+  "include": [
+    {
+      "text": "include( $file )",
+      "range": {
+        "byteOffset": {
+          "start": 883,
+          "end": 899
+        },
+        "start": {
+          "line": 35,
+          "column": 1
+        },
+        "end": {
+          "line": 35,
+          "column": 17
+        }
+      },
+      "file": "vulnerabilities/fi/index.php",
+      "lines": "\tinclude( $file );\r",
+      "charCount": {
+        "leading": 1,
+        "trailing": 2
+      },
+      "language": "Php"
+    }
+  ],
+  "persist": [
+    {
+      "text": "move_uploaded_file( $_FILES[ 'uploaded' ][ 'tmp_name' ], $target_path )",
+      "range": {
+        "byteOffset": {
+          "start": 270,
+          "end": 341
+        },
+        "start": {
+          "line": 8,
+          "column": 6
+        },
+        "end": {
+          "line": 8,
+          "column": 77
+        }
+      },
+      "file": "vulnerabilities/upload/source/low.php",
+      "lines": "\tif( !move_uploaded_file( $_FILES[ 'uploaded' ][ 'tmp_name' ], $target_path ) ) {\r",
+      "charCount": {
+        "leading": 6,
+        "trailing": 5
+      },
+      "language": "Php",
+      "metaVariables": {
+        "single": {},
+        "multi": {
+          "ARGS": [
+            {
+              "text": "$_FILES[ 'uploaded' ][ 'tmp_name' ]",
+              "range": {
+                "byteOffset": {
+                  "start": 290,
+                  "end": 325
+                },
+                "start": {
+                  "line": 8,
+                  "column": 26
+                },
+                "end": {
+                  "line": 8,
+                  "column": 61
+                }
+              }
+            },
+            {
+              "text": ",",
+              "range": {
+                "byteOffset": {
+                  "start": 325,
+                  "end": 326
+                },
+                "start": {
+                  "line": 8,
+                  "column": 61
+                },
+                "end": {
+                  "line": 8,
+                  "column": 62
+                }
+              }
+            },
+            {
+              "text": "$target_path",
+              "range": {
+                "byteOffset": {
+                  "start": 327,
+                  "end": 339
+                },
+                "start": {
+                  "line": 8,
+                  "column": 63
+                },
+                "end": {
+                  "line": 8,
+                  "column": 75
+                }
+              }
+            }
+          ]
+        },
+        "transformed": {}
+      }
+    }
+  ],
+  "name": [
+    {
+      "text": "basename( $_FILES[ 'uploaded' ][ 'name' ] )",
+      "range": {
+        "byteOffset": {
+          "start": 168,
+          "end": 211
+        },
+        "start": {
+          "line": 5,
+          "column": 17
+        },
+        "end": {
+          "line": 5,
+          "column": 60
+        }
+      },
+      "file": "vulnerabilities/upload/source/low.php",
+      "lines": "\t$target_path .= basename( $_FILES[ 'uploaded' ][ 'name' ] );\r",
+      "charCount": {
+        "leading": 17,
+        "trailing": 2
+      },
+      "language": "Php",
+      "metaVariables": {
+        "single": {},
+        "multi": {
+          "ARGS": [
+            {
+              "text": "$_FILES[ 'uploaded' ][ 'name' ]",
+              "range": {
+                "byteOffset": {
+                  "start": 178,
+                  "end": 209
+                },
+                "start": {
+                  "line": 5,
+                  "column": 27
+                },
+                "end": {
+                  "line": 5,
+                  "column": 58
+                }
+              }
+            }
+          ]
+        },
+        "transformed": {}
+      }
+    }
+  ]
+}

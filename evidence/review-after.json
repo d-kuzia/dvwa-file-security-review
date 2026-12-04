@@ -1,0 +1,92 @@
+{
+  "R1": {
+    "menu_http": 200,
+    "note_http": 404,
+    "marker_visible": false,
+    "pass": true
+  },
+  "R2": {
+    "input": "note.txt",
+    "bytes": 22,
+    "http": 422,
+    "created": 0,
+    "changed": 0,
+    "response": "Choose a valid JPEG or PNG smaller than 100000 bytes.",
+    "plain_text_saved": false,
+    "pass": true
+  },
+  "R3": {
+    "first": {
+      "input": "tile.png",
+      "bytes": 69,
+      "http": 200,
+      "created": 1,
+      "changed": 0,
+      "response": "View image"
+    },
+    "second": {
+      "input": "tile.png",
+      "bytes": 69,
+      "http": 200,
+      "created": 1,
+      "changed": 0,
+      "response": "View image"
+    },
+    "original_sha256": "3e834c476032f4a62112d05d0a08bed52dfacf410d39157790fdb3913766d140",
+    "final_sha256": "3e834c476032f4a62112d05d0a08bed52dfacf410d39157790fdb3913766d140",
+    "two_distinct_images": true,
+    "pass": true
+  },
+  "R4": {
+    "small": {
+      "input": "small.png",
+      "bytes": 99999,
+      "http": 200,
+      "created": 1,
+      "changed": 0,
+      "response": "View image"
+    },
+    "large": {
+      "input": "large.png",
+      "bytes": 100001,
+      "http": 422,
+      "created": 0,
+      "changed": 0,
+      "response": "Choose a valid JPEG or PNG smaller than 100000 bytes."
+    },
+    "saved_bytes": 0,
+    "pass": true
+  },
+  "R5": {
+    "input": "sample.png",
+    "bytes": 103,
+    "http": 200,
+    "created": 1,
+    "changed": 0,
+    "response": "View image",
+    "download_http": 200,
+    "published_bytes": 91,
+    "marker_visible": false,
+    "published_sha256": "3e834c476032f4a62112d05d0a08bed52dfacf410d39157790fdb3913766d140",
+    "pass": true
+  },
+  "T6": {
+    "normal": {
+      "input": "valid.png",
+      "bytes": 69,
+      "http": 200,
+      "created": 1,
+      "changed": 0,
+      "response": "View image"
+    },
+    "incomplete": {
+      "input": "incomplete.png",
+      "bytes": 69,
+      "http": 403,
+      "created": 0,
+      "changed": 0,
+      "response": "Invalid form token."
+    },
+    "pass": true
+  }
+}
